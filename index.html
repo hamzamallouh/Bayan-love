@@ -24,7 +24,7 @@ section.content{padding:90px 20px;position:relative}.wrap{max-width:1000px;margi
 .float{position:fixed;bottom:20px;left:20px;z-index:8;background:#d8b879;color:#0c1b29;border:0;border-radius:50%;width:48px;height:48px;font-size:18px;box-shadow:0 8px 25px #0005;cursor:pointer}
 @media(max-width:600px){section.content{padding:70px 17px}.law-grid{grid-template-columns:1fr}.countdown{gap:6px}.timebox{padding:16px 3px}.hero-copy{font-size:13px}.invite-card{padding:35px 18px}.date-line{letter-spacing:2px}.o1{right:4%}.o2{left:4%}}
 </style>
-</head>
+<link rel="stylesheet" href="enhancement.css"></head>
 <body><div class="grain"></div>
 <header class="hero" id="top"><div class="ornament o1">❧</div><div class="ornament o2">❧</div><div class="hero-inner">
 <div class="eyebrow">A NEW CHAPTER BEGINS · 19 DECEMBER 2026</div><div class="monogram">H ♥ B</div>
@@ -74,4 +74,4 @@ document.querySelectorAll('.law').forEach(b=>b.addEventListener('click',()=>b.cl
 const target=new Date('2026-12-19T16:30:00+03:00').getTime();
 function tick(){let n=target-Date.now();if(n<=0){document.getElementById('countdown').style.display='none';document.getElementById('countText').textContent='اليوم الذي انتظرناه صار حكايتنا الجميلة. الحمد لله الذي جمعنا ❤️';return}const d=Math.floor(n/86400000),h=Math.floor(n%86400000/3600000),m=Math.floor(n%3600000/60000),s=Math.floor(n%60000/1000);document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('mins').textContent=m;document.getElementById('secs').textContent=s;}
 tick();setInterval(tick,1000);
-</script></body></html>
+</script><script src="enhancement.js"></script></body></html>
